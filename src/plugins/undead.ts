@@ -5,7 +5,7 @@ export const undead = {
   colors: {
     primary: "#ffd428",
     secondary: "#424242",
-    surface: "rgba(0, 0, 0, 0.9)",
+    surface: "#000000",
     "w3-gold": "#FFD428",
     "w3-race-bg": colors.shades.black,
     lost: colors.red.accent2,
