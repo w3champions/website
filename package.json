@@ -75,7 +75,7 @@
     "@vitejs/plugin-vue": "^6.1.2",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/test-utils": "~2.6.0",
-    "dotenv": "^16.0.3",
+    "dotenv": "^18.0.10",
     "dprint": "^0.53.2",
     "eslint": "^10.17.0",
     "eslint-plugin-lodash": "^8.1.0",
