@@ -17,7 +17,7 @@
         @update:model-value="(value: BanStatus | null) => emit('update:query', { ...query, status: value, page: 1 })"
       />
     </div>
-    <slot v-if="listFailed" name="list-error"></slot>
+    <slot v-if="listFailed" name="list-error" />
     <p v-else-if="noneWithStatus" class="text-medium-emphasis account-none">{{ t(key("no_bans_with_status")) }}</p>
     <ban-table
       v-else

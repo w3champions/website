@@ -290,8 +290,8 @@ export default defineComponent({
       overallStatsStore.loadMatchupLengthStatistics(selectedMatchupRace1.value, selectedMatchupRace2.value, selectedMatchupSeason.value);
     }
 
-    function setNormalizedGamesPerDay(normalized: boolean) {
-      normalizedGamesPerDay.value = normalized;
+    function setNormalizedGamesPerDay(normalized: boolean | null) {
+      normalizedGamesPerDay.value = normalized === true;
     }
 
     const seasons = computed<string[]>(() =>

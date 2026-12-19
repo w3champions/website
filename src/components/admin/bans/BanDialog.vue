@@ -19,7 +19,7 @@
               <div class="text-body-2 text-medium-emphasis">{{ issuedText(ban, tr) }}</div>
             </template>
             <template v-else-if="accountKey === null">
-              <slot name="player" :pick="pick"></slot>
+              <slot name="player" :pick="pick" />
               <div v-if="pickedKey !== null && dialogStore.account" class="ban-field-picked mt-1">
                 <b>{{ dialogStore.account.currentBattleTag }}</b>
                 <span v-if="pickedMatched !== null && !sameTag(pickedMatched, dialogStore.account.currentBattleTag)" class="text-medium-emphasis">

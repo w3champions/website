@@ -28,7 +28,7 @@ steps:
   - task: UseNode@1
     displayName: use node version
     inputs:
-      version: '24.x'
+      version: '26.x'
 
   - task: Npm@1
     displayName: install

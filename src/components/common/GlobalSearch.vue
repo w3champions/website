@@ -123,7 +123,7 @@ export default defineComponent({
     }
 
     // Reached the end of the list, try to load more players
-    function endIntersect(_entries: unknown, _observer: unknown, isIntersecting: boolean) {
+    function endIntersect(isIntersecting: boolean) {
       if (isIntersecting && !isLoading.value && allowAppend()) {
         searchChangeHandler(true);
       }

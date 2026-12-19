@@ -10,12 +10,12 @@
       </v-btn>
     </header>
     <v-divider />
-    <v-card-text class="portrait-dialog__body"><slot></slot></v-card-text>
+    <v-card-text class="portrait-dialog__body"><slot /></v-card-text>
     <v-divider />
     <v-card-actions class="portrait-dialog__footer">
       <v-spacer />
       <v-btn variant="text" :disabled="busy" @click="$emit('close')">{{ closeLabel }}</v-btn>
-      <slot name="actions"></slot>
+      <slot name="actions" />
     </v-card-actions>
   </v-card>
 </template>

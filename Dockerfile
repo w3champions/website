@@ -1,5 +1,5 @@
 # build stage
-FROM node:24-alpine as build-stage
+FROM node:26-alpine as build-stage
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm install --frozen-lockfile
