@@ -5,7 +5,11 @@
 <script setup lang="ts">
 import FileDropZone from "@/components/common/FileDropZone.vue";
 withDefaults(defineProps<{ modelValue?: File[]; accept?: string; multiple?: boolean; disabled?: boolean; label?: string }>(), {
-  modelValue: () => [], accept: ".w3m,.w3x", multiple: false, disabled: false, label: "Drag & drop map files here",
+  modelValue: () => [],
+  accept: ".w3m,.w3x",
+  multiple: false,
+  disabled: false,
+  label: "Drag & drop map files here",
 });
 defineEmits<{ "update:modelValue": [files: File[]] }>();
 </script>

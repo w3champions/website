@@ -23,7 +23,9 @@
 <script setup lang="ts">
 import { mdiClose } from "@mdi/js";
 withDefaults(defineProps<{ title: string; subtitle?: string; busy?: boolean; closeLabel?: string }>(), {
-  subtitle: "", busy: false, closeLabel: "Cancel",
+  subtitle: "",
+  busy: false,
+  closeLabel: "Cancel",
 });
 defineEmits<{ close: [] }>();
 </script>
