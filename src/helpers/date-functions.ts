@@ -46,7 +46,7 @@ export const formatTimestampStringToRelativeTime = (str: timestampString, locale
 };
 
 export const formatTimestampString = (str: timestampString | Date, formatting: string): string => {
-  return format(parseJSON(str), formatting);
+  return format(str instanceof Date ? str : parseJSON(str), formatting);
 };
 
 // Converts a date string formatted as "yyyy-MM-dd" to "yyyy-MM-ddTHH:mm:ss.SSSZ", where the day is the one in the text

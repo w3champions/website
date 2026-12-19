@@ -8,7 +8,7 @@ import { GameDay } from "@/store/overallStats/types";
 import LineChart from "@/components/overall-statistics/LineChart.vue";
 import { ChartData } from "chart.js";
 import { parseJSON } from "date-fns";
-import { utcToZonedTime } from "date-fns-tz";
+import { toZonedTime } from "date-fns-tz";
 
 export default defineComponent({
   name: "AmountPerDayChart",
@@ -24,7 +24,7 @@ export default defineComponent({
   setup(props) {
     const { t } = useI18n();
 
-    const gameDayDates = ref<Date[]>(props.gameDays.map((g) => utcToZonedTime(parseJSON(g.date), "UTC")));
+    const gameDayDates = ref<Date[]>(props.gameDays.map((g) => toZonedTime(parseJSON(g.date), "UTC")));
     const gameDayCounts = ref<number[]>(props.gameDays.map((g) => g.gamesPlayed));
 
     const chartData = computed<ChartData<"line">>(() => ({

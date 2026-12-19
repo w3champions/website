@@ -12,7 +12,7 @@ import { computed, type PropType, defineComponent } from "vue";
 import type { PlayerMmrRpTimeline } from "@/store/player/types";
 import type { ChartData , ChartOptions, ScriptableContext } from "chart.js";
 import { parseJSON, startOfDay } from "date-fns";
-import { utcToZonedTime } from "date-fns-tz";
+import { toZonedTime } from "date-fns-tz";
 import LineChart, { defaultOptions, defaultOptionsXAxis, getBackgroundColor } from "@/components/overall-statistics/LineChart.vue";
 
 export default defineComponent({
@@ -31,7 +31,7 @@ export default defineComponent({
     const rpValues = computed<number[]>(() => props.mmrRpTimeline.mmrRpAtDates.map((m) => m.rp));
 
     // Workaround: prevent dates from moving into the next day due to timezone conversion.
-    const dates = computed<Date[]>(() => props.mmrRpTimeline.mmrRpAtDates.map((m) => startOfDay(utcToZonedTime(parseJSON(m.date), "UTC"))));
+    const dates = computed<Date[]>(() => props.mmrRpTimeline.mmrRpAtDates.map((m) => startOfDay(toZonedTime(parseJSON(m.date), "UTC"))));
 
     const chartOptions = computed<ChartOptions>(() => {
       const options: ChartOptions = {
