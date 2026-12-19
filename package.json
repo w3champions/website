@@ -84,7 +84,7 @@
     "google-spreadsheet": "^5.3.0",
     "jsdom": "^29.1.1",
     "prettier": "^3.10.3",
-    "sass": "~1.99.0",
+    "sass": "~1.109.0",
     "terser": "^5.51.4",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.76.0",
