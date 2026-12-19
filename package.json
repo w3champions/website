@@ -51,7 +51,7 @@
     "chartjs-plugin-zoom": "^2.2.0",
     "date-fns": "^2.29.3",
     "date-fns-tz": "^2.0.0",
-    "debounce": "^3.0.0",
+    "debounce": "^4.0.0",
     "gifuct-js": "2.1.2",
     "js-cookie": "^3.0.5",
     "leaflet": "^1.9.4",
