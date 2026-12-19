@@ -24,19 +24,22 @@ async function show(attendees: SmurfEventAttendeePresence[], anchors: string[] =
 const rows = () => wrapper.findAll("tbody tr");
 
 test("the attendee table shows how each attendee got in and No PC recorded for an attendee whose logins name no PC", async () => {
-  await show([
-    {
-      battleTag: "Host#1001",
-      entry: "network",
-      venueLogins: 4,
-      elsewhere: { logins: 9, networks: 2, homeLogins: 7 },
-      nearestSwitchMinutes: 12,
-      samePcRecorded: true,
-      countries: ["DE"],
-      providers: ["Example Telecom"],
-    },
-    { battleTag: "Guest#1003", entry: "pc", venueLogins: 1, elsewhere: { logins: 0, networks: 0, homeLogins: 0 }, samePcRecorded: false, countries: [], providers: [] },
-  ], ["Host#1001"]);
+  await show(
+    [
+      {
+        battleTag: "Host#1001",
+        entry: "network",
+        venueLogins: 4,
+        elsewhere: { logins: 9, networks: 2, homeLogins: 7 },
+        nearestSwitchMinutes: 12,
+        samePcRecorded: true,
+        countries: ["DE"],
+        providers: ["Example Telecom"],
+      },
+      { battleTag: "Guest#1003", entry: "pc", venueLogins: 1, elsewhere: { logins: 0, networks: 0, homeLogins: 0 }, samePcRecorded: false, countries: [], providers: [] },
+    ],
+    ["Host#1001"],
+  );
 
   expect(wrapper.findAll("thead th[scope='col']").map((h) => h.text())).toEqual([
     "Attendee",
