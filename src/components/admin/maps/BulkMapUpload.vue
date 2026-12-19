@@ -154,7 +154,7 @@
               class="mt-2"
             />
 
-            <v-row dense class="mt-1">
+            <v-row density="compact" class="mt-1">
               <v-col cols="12" md="6">
                 <!-- Rows we could not match are fixable in place: pick the map here
                      instead of renaming the file and dropping it again. -->

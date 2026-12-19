@@ -32,7 +32,7 @@
               color="primary"
               @update:model-value="onModuleChange"
             >
-              <template v-slot:item="{ props, item }">
+              <template v-slot:item="{ props, internalItem: item }">
                 <v-list-item v-bind="props">
                   <v-list-item-subtitle>{{ item.raw.description }}</v-list-item-subtitle>
                 </v-list-item>

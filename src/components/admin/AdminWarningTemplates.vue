@@ -98,7 +98,7 @@
                 variant="underlined"
                 color="primary"
               >
-                <template v-slot:item="{ props, item }">
+                <template v-slot:item="{ props, internalItem: item }">
                   <v-list-item v-bind="props">
                     <template v-slot:prepend>
                       <v-icon :color="item.raw.color">{{ item.raw.icon }}</v-icon>

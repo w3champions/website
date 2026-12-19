@@ -60,7 +60,7 @@
     "vue-country-flag-next": "^2.3.2",
     "vue-i18n": "^11.5.2",
     "vue-router": "^5.7.6",
-    "vuetify": "^3.13.8",
+    "vuetify": "^4.4.1",
     "wasm-webp": "0.1.0"
   },
   "devDependencies": {

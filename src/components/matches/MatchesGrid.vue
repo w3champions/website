@@ -33,7 +33,7 @@
                 <div v-if="hasServerInfo(item)" class="server-icon-row server-icon-row--ffa">
                   <host-icon :host="item.serverInfo" />
                 </div>
-                <v-row v-if="alwaysLeftName" justify="center">
+                <v-row v-if="alwaysLeftName" class="justify-center">
                   <v-col offset="4" class="py-1">
                     <team-match-info
                       :not-clickable="!unfinished"
@@ -47,7 +47,7 @@
                     />
                   </v-col>
                 </v-row>
-                <v-row v-for="(team, index) in getOpponentTeams(item)" :key="index" justify="center">
+                <v-row v-for="(team, index) in getOpponentTeams(item)" :key="index" class="justify-center">
                   <v-col offset="4" class="py-1">
                     <team-match-info
                       :not-clickable="!unfinished"
@@ -67,7 +67,7 @@
                 class="force-no-wrap"
                 @click="goToMatchDetailPage(item)"
               >
-                <v-col :cols="teamColumnWidth" class="team-match-info-container left-side" align-self="center">
+                <v-col :cols="teamColumnWidth" class="team-match-info-container left-side align-self-center">
                   <team-match-info
                     :not-clickable="!unfinished"
                     :team="alwaysLeftName ? getPlayerTeam(item) : getLeftTeam(item)"
@@ -83,7 +83,7 @@
                   <span class="text-no-wrap">{{ $t(`views_matchdetail.vs`) }}</span>
                   <host-icon v-if="hasServerInfo(item)" :host="item.serverInfo" />
                 </v-col>
-                <v-col :cols="teamColumnWidth" class="team-match-info-container" align-self="center">
+                <v-col :cols="teamColumnWidth" class="team-match-info-container align-self-center">
                   <team-match-info
                     :not-clickable="!unfinished"
                     :team="alwaysLeftName ? getOpponentTeam(item) : getRightTeam(item)"

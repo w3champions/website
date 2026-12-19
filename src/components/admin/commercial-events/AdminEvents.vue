@@ -22,7 +22,7 @@
         Allocations couldn't be loaded: {{ allocationsStore.loadError }}
       </v-alert>
 
-      <v-row dense>
+      <v-row density="compact">
         <v-col cols="12" sm="6" md="3">
           <v-select
             v-model="store.filters.status"

@@ -51,14 +51,14 @@
             </v-row>
           </v-card-title>
           <v-container v-if="ongoingMatch.id" class="pt-2">
-            <v-row justify="center">
+            <v-row class="justify-center">
               <div class="d-flex justify-center" style="font-size: 0.9rem">
                 <span>Live</span>
                 <span class="live-match__indicator circle blinker"></span>
                 <span class="live-match__duration">{{ getDuration(ongoingMatch) }}</span>
               </div>
             </v-row>
-            <v-row justify="center">
+            <v-row class="justify-center">
               <div v-if="!isOngoingMatchFFA" class="d-flex align-center">
                 <div class="live-match__team">
                   <team-match-info
@@ -84,14 +84,14 @@
                 {{ $t("views_player.playingFFA") }}
               </div>
             </v-row>
-            <v-row justify="center">
+            <v-row class="justify-center">
               <div style="font-size: 0.9rem">
                 <span>
                   {{ mapNameFromMatch(ongoingMatch) }}
                 </span>
               </div>
             </v-row>
-            <v-row justify="center">
+            <v-row class="justify-center">
               <host-icon
                 v-if="ongoingMatch.serverInfo && ongoingMatch.serverInfo.provider"
                 :host="ongoingMatch.serverInfo"

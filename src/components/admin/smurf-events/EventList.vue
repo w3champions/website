@@ -2,7 +2,7 @@
   <v-card class="mb-4">
     <v-card-text>
       <div class="text-body-2 text-medium-emphasis mb-4">{{ t(key("list_hint")) }}</div>
-      <v-row class="align-center" dense>
+      <v-row density="compact" class="align-center">
         <v-col cols="12" sm="4" md="3">
           <v-select
             :model-value="filters.origin"

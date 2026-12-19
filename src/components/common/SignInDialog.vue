@@ -7,8 +7,7 @@
         <v-row
           v-for="gateway in gateways"
           :key="gateway.id"
-          class="pa-2"
-          justify="center"
+          class="pa-2 justify-center"
         >
           <v-btn block size="x-large" @click="signIn(gateway)">
             <v-col cols="5">

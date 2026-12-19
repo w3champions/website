@@ -7,7 +7,7 @@
     </v-card-title>
 
     <v-container>
-      <v-row dense align="center">
+      <v-row class="align-center" density="compact">
         <v-col cols="12" md="5">
           <battle-tag-picker v-model="picked" :reset-key="pickerKey" label="Find a player" />
         </v-col>

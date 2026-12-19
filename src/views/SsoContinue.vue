@@ -1,6 +1,6 @@
 <template>
   <v-container>
-    <v-row justify="center" align="center" class="fill-height">
+    <v-row class="fill-height justify-center align-center">
       <v-col cols="12" md="6">
         <v-card class="text-center pt-1 pb-2">
           <v-card-text>

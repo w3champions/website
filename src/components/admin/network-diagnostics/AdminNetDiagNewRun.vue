@@ -39,7 +39,7 @@
             color="primary"
             @update:modelValue="onBattleTagsChange"
           >
-            <template v-slot:chip="{ props: chipProps, item }">
+            <template v-slot:chip="{ props: chipProps, internalItem: item }">
               <v-chip v-bind="chipProps" size="small" :color="isBattleTag(item.title) ? undefined : 'error'">{{ item.title }}</v-chip>
             </template>
           </v-combobox>
@@ -87,7 +87,7 @@
           variant="underlined"
           color="primary"
         />
-        <v-row dense>
+        <v-row density="compact">
           <v-col cols="12" md="6">
             <div class="text-caption text-medium-emphasis">Core servers</div>
             <v-checkbox
@@ -134,7 +134,7 @@
 
       <section aria-labelledby="netdiag-options" class="mb-8">
         <h3 id="netdiag-options" class="text-subtitle-1 font-weight-bold mb-1">Methods and options</h3>
-        <v-row dense>
+        <v-row density="compact">
           <v-col v-for="method in NETDIAG_METHODS" :key="method" cols="12" sm="6" md="4">
             <v-checkbox v-model="draft.methods" :value="method" :label="METHOD_LABELS[method]" color="primary" density="compact" hide-details />
           </v-col>

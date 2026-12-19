@@ -135,7 +135,7 @@
           <v-col class="mt-2 mb-2">
             <v-card-title class="justify-center">Currently Assigned</v-card-title>
 
-            <v-row v-if="hasSpecialPortraits" no-gutters :justify="'start'">
+            <v-row v-if="hasSpecialPortraits" no-gutters class="justify-start">
               <v-col v-for="portraitId in searchedPlayerPortraits" :key="portraitId" cols="2" md="1">
                 <assign-portrait :portraitId="portraitId" class="pa-1" />
               </v-col>

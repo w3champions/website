@@ -41,7 +41,7 @@ export default defineComponent({
     // legibility needs. See helpers/colorContrast.ts.
     const background = computed<string>(() =>
       resolveBackgroundHex(
-        theme.current.value.colors["w3-race-bg"],
+        typeof theme.current.value.colors["w3-race-bg"] === "string" ? theme.current.value.colors["w3-race-bg"] : undefined,
         theme.current.value.dark,
       )
     );

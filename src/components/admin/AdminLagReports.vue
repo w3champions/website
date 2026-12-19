@@ -11,7 +11,7 @@
     </v-container>
 
     <v-container>
-      <v-row dense>
+      <v-row density="compact">
         <v-col cols="12" md="2">
           <v-text-field
             v-model="filters.battleTag"
@@ -68,7 +68,7 @@
           />
         </v-col>
       </v-row>
-      <v-row dense>
+      <v-row density="compact">
         <v-col cols="12" md="2">
           <v-select
             v-model="filters.issueCategory"

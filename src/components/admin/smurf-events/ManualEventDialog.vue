@@ -22,7 +22,7 @@
           color="primary"
           autofocus
         />
-        <v-row dense>
+        <v-row density="compact">
           <v-col cols="12" sm="6">
             <v-text-field
               v-model="draft.from"

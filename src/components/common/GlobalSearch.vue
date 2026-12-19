@@ -36,7 +36,7 @@
         autocomplete="off"
         variant="underlined"
       >
-        <template v-slot:item="{ props, item }">
+        <template v-slot:item="{ props, internalItem: item }">
           <v-list-item :prepend-avatar="getPlayerAvatarUrl(item.raw)" v-bind="props">
             <div>
               <v-list-item-title>

@@ -1,58 +1,58 @@
 <template>
   <div>
-    <v-row dense :class="left ? 'justify-end' : 'justify-start'">
-      <v-col :order="left ? 1 : 3" cols="auto" :style="{ 'text-align': alignText }">
-        <v-row dense>
+    <v-row density="compact" :class="left ? 'justify-end' : 'justify-start'">
+      <v-col :class="left ? 'order-1' : 'order-3'" cols="auto" :style="{ 'text-align': alignText }">
+        <v-row density="compact">
           <v-col>{{ $t("components_match-details_playerperformanceonmatch.unitskilled") }}</v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col>{{ $t("components_match-details_playerperformanceonmatch.unitsproduced") }}</v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col>{{ $t("components_match-details_playerperformanceonmatch.goldmined") }}</v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col>{{ $t("components_match-details_playerperformanceonmatch.lumbermined") }}</v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col>{{ $t("components_match-details_playerperformanceonmatch.upkeeplost") }}</v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col>{{ $t("components_match-details_playerperformanceonmatch.largestarmy") }}</v-col>
         </v-row>
       </v-col>
-      <v-col :order="1" cols="1" />
+      <v-col class="order-1" cols="1" />
       <v-col
         cols="auto"
-        :order="left ? 3 : 0"
+        :class="left ? 'order-3' : 'order-0'"
         :style="{ 'text-align': alignText }"
       >
-        <v-row dense>
+        <v-row density="compact">
           <v-col :class="unitsKilledComparison">
             <number-display :object="unitScore" value="unitsKilled" :align="alignText" />
           </v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col :class="unitsProducedComparison">
             <number-display :object="unitScore" value="unitsProduced" :align="alignText" />
           </v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col :class="goldComparison">
             <number-display :object="resourceScore" value="goldCollected" :align="alignText" />
           </v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col :class="woodComparison">
             <number-display :object="resourceScore" value="lumberCollected" :align="alignText" />
           </v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col :class="upkeepComparison">
             <number-display :object="resourceScore" value="goldUpkeepLost" :align="alignText" />
           </v-col>
         </v-row>
-        <v-row dense>
+        <v-row density="compact">
           <v-col :class="armyComparison">
             <number-display :object="unitScore" value="largestArmy" :delimiter="AddValuesDelimiter.SLASH" :align="alignText" />
           </v-col>

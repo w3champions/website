@@ -33,7 +33,7 @@
           </v-card-text>
         </v-card>
 
-        <v-row dense class="mb-4">
+        <v-row density="compact" class="mb-4">
           <v-col v-for="tile in counterTiles(detail.run.counters)" :key="tile.label" cols="6" md="3">
             <v-card variant="tonal" :color="tile.color">
               <v-card-text>

@@ -9,6 +9,16 @@ import { nightelf } from "./nightelf";
 import { undead } from "./undead";
 
 export const vuetify = createVuetify({
+  // Vuetify 4 lowered the default breakpoints; keep the Vuetify 3 values (and the matching $grid-breakpoints in
+  // src/scss/vuetify/settings.scss) until the layouts are reviewed.
+  display: {
+    thresholds: {
+      md: 960,
+      lg: 1280,
+      xl: 1920,
+      xxl: 2560,
+    },
+  },
   theme: {
     defaultTheme: "human",
     variations: {

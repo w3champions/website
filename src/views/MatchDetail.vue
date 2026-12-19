@@ -26,7 +26,7 @@
           />
           <div v-else-if="!loading && match.teams?.length">
             <v-card-title class="justify-center">
-              <v-row justify="space-around">
+              <v-row class="justify-space-around">
                 <v-col cols="1" class="pl-0 pr-0">
                   <v-card-subtitle class="pa-0 text-uppercase opacity-100">
                     <div v-if="isGatewayNeeded">
@@ -42,25 +42,25 @@
                     style="padding-right: 0px"
                   />
                 </v-col>
-                <v-col v-if="!matchIsFFA" cols="4" align-self="center">
+                <v-col v-if="!matchIsFFA" class="align-self-center" cols="4">
                   <team-match-info
                     :big-race-icon="true"
                     :left="true"
                     :team="match.teams[0]"
                   />
                 </v-col>
-                <v-col cols="1" class="text-center" align-self="center">
+                <v-col cols="1" class="text-center align-self-center">
                   <span v-if="!matchIsFFA">{{
                     $t(`views_matchdetail.vs`)
                   }}</span>
                 </v-col>
-                <v-col v-if="!matchIsFFA" cols="4" align-self="center">
+                <v-col v-if="!matchIsFFA" class="align-self-center" cols="4">
                   <team-match-info
                     :big-race-icon="true"
                     :team="match.teams[1]"
                   />
                 </v-col>
-                <v-col v-if="matchIsFFA" cols="6" align-self="center">
+                <v-col v-if="matchIsFFA" class="align-self-center" cols="6">
                   <team-match-info
                     class="ma-1"
                     :big-race-icon="true"
@@ -195,7 +195,7 @@
           <v-row v-if="isCompleteGame && matchIsFFA" class="mb-3">
             <v-col cols="2" />
             <v-col>
-              <v-row v-for="(label, index) in rowLabels" :key="label" dense>
+              <v-row v-for="(label, index) in rowLabels" :key="label" density="compact">
                 <v-col>
                   {{ label }}
                 </v-col>

@@ -1,7 +1,7 @@
 <template>
   <section aria-labelledby="netdiag-fleet">
     <h3 id="netdiag-fleet" class="text-subtitle-1 font-weight-bold mb-2">Fleet view</h3>
-    <v-row dense align="center">
+    <v-row class="align-center" density="compact">
       <v-col cols="12" md="4" lg="3">
         <v-select v-model="targetKey" :items="targetItems" label="Target" variant="underlined" color="primary" hide-details />
       </v-col>

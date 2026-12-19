@@ -32,7 +32,7 @@
       </v-tooltip>
     </v-card-title>
     <v-card-text>
-      <v-row v-if="loading" justify="center" class="ma-1">
+      <v-row v-if="loading" class="ma-1 justify-center">
         <v-progress-circular indeterminate />
       </v-row>
       <v-alert v-else-if="errorMessage" :type="isUnavailable ? 'info' : 'error'" variant="tonal" class="ma-1">

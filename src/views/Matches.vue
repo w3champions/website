@@ -4,7 +4,7 @@
       <v-col cols="12">
         <v-card tile>
           <v-card-title class="pt-3">
-            <v-row no-gutters align="start">
+            <v-row class="align-start" no-gutters>
               <v-col cols="auto">
                 {{ $t("views_app.matches") }}
               </v-col>

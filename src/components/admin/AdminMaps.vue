@@ -42,7 +42,7 @@
           />
         </v-dialog>
 
-        <v-row class="pt-2 px-1" align="center">
+        <v-row class="pt-2 px-1 align-center">
           <v-col cols="12" sm="6" md="3">
             <v-text-field
               v-model="search"
@@ -78,12 +78,12 @@
             >
               <!-- Same chips as the table's Status column, so the filter reads as
                    the thing it filters. -->
-              <template v-slot:selection="{ item }">
+              <template v-slot:selection="{ internalItem: item }">
                 <v-chip size="small" variant="flat" :color="statusColor(item.value)" class="mr-1">
                   {{ item.title }}
                 </v-chip>
               </template>
-              <template v-slot:item="{ props: itemProps, item }">
+              <template v-slot:item="{ props: itemProps, internalItem: item }">
                 <v-list-item v-bind="itemProps" title="">
                   <v-chip size="small" variant="flat" :color="statusColor(item.value)">
                     {{ item.title }}

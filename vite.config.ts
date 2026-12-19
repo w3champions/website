@@ -6,9 +6,20 @@ import vuetify from "vite-plugin-vuetify";
 export default defineConfig({
   plugins: [
     vue(),
-    vuetify({ autoImport: true }), // Enabled by default
+    vuetify({ autoImport: true, styles: { configFile: "src/scss/vuetify/settings.scss" } }), // autoImport enabled by default
   ],
   clearScreen: false,
+  optimizeDeps: {
+    // Vuetify 4 stacks overlays through a shared singleton; pre-bundle the overlay modules together so dev mode
+    // does not create two instances (https://vuetifyjs.com/en/getting-started/upgrade-guide/#vite-overlay-z-index-in-dev-mode).
+    include: [
+      "vuetify/components/VOverlay",
+      "vuetify/components/VDialog",
+      "vuetify/components/VMenu",
+      "vuetify/components/VSelect",
+      "vuetify/components/VTooltip",
+    ],
+  },
   server: {
     port: 8080,
   },
@@ -20,18 +31,6 @@ export default defineConfig({
       "@": fileURLToPath(new URL("./src", import.meta.url)),
     },
     extensions: [".mjs", ".js", ".ts", ".vue", ".jsx", ".tsx", ".json"],
-  },
-  css: {
-    // https://vitejs.dev/config/#css-preprocessoroptions
-    preprocessorOptions: {
-      sass: {
-        additionalData: [
-          // vuetify variable overrides
-          "@import '@/scss/variables.scss'",
-          "",
-        ].join("\n"),
-      },
-    },
   },
   build: {
     rolldownOptions: {

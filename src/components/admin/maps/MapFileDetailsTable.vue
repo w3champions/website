@@ -4,7 +4,7 @@
       <wc3-text :text="gameMap.description" />
     </div>
 
-    <v-row dense>
+    <v-row density="compact">
       <v-col v-for="field in fields" :key="field.label" cols="12" sm="6">
         <div class="d-flex ga-2">
           <span class="text-medium-emphasis" style="min-width: 120px;">{{ field.label }}</span>
