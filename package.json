@@ -57,7 +57,7 @@
     "leaflet": "^1.9.4",
     "lodash": "^4.18.1",
     "marked": "^18.4.2",
-    "pinia": "^2.0.32",
+    "pinia": "^4.1.1",
     "vue": "^3.5.48",
     "vue-chartjs": "^5.3.7",
     "vue-country-flag-next": "^2.3.2",
