@@ -215,7 +215,7 @@ import { Editor, EditorContent } from "@tiptap/vue-3";
 import { Document } from "@tiptap/extension-document";
 import { Paragraph } from "@tiptap/extension-paragraph";
 import { Text } from "@tiptap/extension-text";
-import { History } from "@tiptap/extension-history";
+import { UndoRedo, Dropcursor } from "@tiptap/extensions";
 import { Strike } from "@tiptap/extension-strike";
 import { Underline } from "@tiptap/extension-underline";
 import { Italic } from "@tiptap/extension-italic";
@@ -223,12 +223,9 @@ import { Bold } from "@tiptap/extension-bold";
 import { Code } from "@tiptap/extension-code";
 import { Link } from "@tiptap/extension-link";
 import { Image } from "@tiptap/extension-image";
-import { BulletList } from "@tiptap/extension-bullet-list";
-import { ListItem } from "@tiptap/extension-list-item";
+import { BulletList, ListItem, OrderedList } from "@tiptap/extension-list";
 import { Heading } from "@tiptap/extension-heading";
 import { HorizontalRule } from "@tiptap/extension-horizontal-rule";
-import { OrderedList } from "@tiptap/extension-ordered-list";
-import { Dropcursor } from "@tiptap/extension-dropcursor";
 import { DataTableHeader } from "vuetify";
 
 export default defineComponent({
@@ -265,7 +262,7 @@ export default defineComponent({
         Italic,
         Strike,
         Underline,
-        History,
+        UndoRedo,
         Dropcursor,
       ],
       content: "",
