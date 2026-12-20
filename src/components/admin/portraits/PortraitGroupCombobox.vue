@@ -10,7 +10,7 @@
     :density="density"
     hide-details="auto"
   >
-    <template v-slot:selection="{ item }">
+    <template v-slot:selection="{ internalItem: item }">
       <v-chip
         color="primary"
         variant="flat"

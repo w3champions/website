@@ -3,7 +3,8 @@ import { timestampString } from "@/store/types";
 
 export const formatSecondsToDuration = (seconds: number): string => {
   const duration: Duration = intervalToDuration({ start: 0, end: seconds * 1000 });
-  let result: string = duration.minutes?.toString().padStart(2, "0") + ":" + duration.seconds?.toString().padStart(2, "0");
+  // date-fns 4 omits zero-valued fields from the duration, so default them to 0.
+  let result: string = (duration.minutes ?? 0).toString().padStart(2, "0") + ":" + (duration.seconds ?? 0).toString().padStart(2, "0");
   if (duration.hours !== undefined && 0 < duration.hours) {
     result = duration.hours.toString() + ":" + result;
   }
@@ -46,7 +47,7 @@ export const formatTimestampStringToRelativeTime = (str: timestampString, locale
 };
 
 export const formatTimestampString = (str: timestampString | Date, formatting: string): string => {
-  return format(parseJSON(str), formatting);
+  return format(str instanceof Date ? str : parseJSON(str), formatting);
 };
 
 // Converts a date string formatted as "yyyy-MM-dd" to "yyyy-MM-ddTHH:mm:ss.SSSZ", where the day is the one in the text

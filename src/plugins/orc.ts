@@ -3,7 +3,7 @@ export const orc = {
   colors: {
     primary: "#5c2604",
     secondary: "#424242",
-    surface: "rgba(199, 186, 161, 0.9)",
+    surface: "#c7baa1",
     "w3-gold": "#FFD428",
     "w3-race-bg": "#c7baa1",
     lost: "#BF0025",

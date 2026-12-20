@@ -185,11 +185,11 @@
                 :label="isOneVsOne ? 'Race' : 'Race (any player)'"
                 v-bind="field"
               >
-                <template v-slot:selection="{ item }">
+                <template v-slot:selection="{ internalItem: item }">
                   <span v-if="item.raw.value !== null" class="race mr-2"><race-icon :key="item.raw.value" :race="item.raw.value" /></span>
                   {{ item.title }}
                 </template>
-                <template v-slot:item="{ props: itemProps, item }">
+                <template v-slot:item="{ props: itemProps, internalItem: item }">
                   <v-list-item v-bind="itemProps">
                     <template v-if="item.raw.value !== null" v-slot:prepend>
                       <span class="race mr-3"><race-icon :race="item.raw.value" /></span>
@@ -198,11 +198,11 @@
                 </template>
               </v-select>
               <v-select v-if="isOneVsOne" v-model="form.opponentRace" :items="races" label="vs race" v-bind="field">
-                <template v-slot:selection="{ item }">
+                <template v-slot:selection="{ internalItem: item }">
                   <span v-if="item.raw.value !== null" class="race mr-2"><race-icon :key="item.raw.value" :race="item.raw.value" /></span>
                   {{ item.title }}
                 </template>
-                <template v-slot:item="{ props: itemProps, item }">
+                <template v-slot:item="{ props: itemProps, internalItem: item }">
                   <v-list-item v-bind="itemProps">
                     <template v-if="item.raw.value !== null" v-slot:prepend>
                       <span class="race mr-3"><race-icon :race="item.raw.value" /></span>

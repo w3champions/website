@@ -26,7 +26,7 @@
           v-for="heroPickPerRace in possibleHeroPickRows"
           :key="heroPickPerRace.map((h) => h.heroId).join('_')"
           no-gutters
-          :justify="'space-between'"
+          class="justify-space-between"
         >
           <v-col
             v-for="heroPickSelection in heroPickPerRace"

@@ -59,7 +59,9 @@ export default defineComponent({
 
     const showBracket = computed<boolean>(() => {
       return [
-        ETournamentState.STARTED, ETournamentState.SHOW_WINNER, ETournamentState.FINISHED,
+        ETournamentState.STARTED,
+        ETournamentState.SHOW_WINNER,
+        ETournamentState.FINISHED,
       ].includes(props.tournament.state);
     });
 

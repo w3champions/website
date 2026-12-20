@@ -26,11 +26,11 @@ npm run type-check-vue # Type-check .ts and .vue files (what CI runs)
 ## Architecture Overview
 
 ### Technology Stack
-- **Vue 3.4** for the frontend framework
+- **Vue 3.5** for the frontend framework
 - **TypeScript 6.0** for type safety
-- **Vuetify 3.10** for Material Design components
+- **Vuetify 4** for Material Design components
 - **Pinia** for state management (stores in `/src/store/`)
-- **Vue Router 4** for routing
+- **Vue Router 5** for routing
 - **Vite** as the build tool
 - **Chart.js** for data visualization
 - **Leaflet** for the map on the network diagnostics pages

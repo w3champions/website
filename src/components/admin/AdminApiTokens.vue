@@ -169,7 +169,7 @@
           </v-alert>
 
           <v-card v-for="(scope, scopeName, index) in tokenForm.scopes" :key="`scope-${index}`" class="mb-2 pa-3" border>
-            <v-row align="center">
+            <v-row class="align-center">
               <v-col cols="3">
                 <v-text-field
                   :model-value="scopeName"

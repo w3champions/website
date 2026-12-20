@@ -81,8 +81,10 @@ async function submit(): Promise<void> {
       return;
     }
     result.value = await AdminService.cleanupPortrait(oauth.token, props.portraitId, {
-      removeAssignments: removeAssignments.value, removeDefinition: removeDefinition.value,
-      deleteS3: deleteS3.value, deleteAlibaba: deleteAlibaba.value,
+      removeAssignments: removeAssignments.value,
+      removeDefinition: removeDefinition.value,
+      deleteS3: deleteS3.value,
+      deleteAlibaba: deleteAlibaba.value,
     });
     emit("cleaned");
   } catch (err) { error.value = err instanceof Error ? err.message : "Cleanup failed. Retry to finish."; }

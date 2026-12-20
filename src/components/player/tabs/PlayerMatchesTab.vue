@@ -1,7 +1,7 @@
 <template>
   <div>
     <v-card-title class="pb-0 pt-3">
-      <v-row no-gutters align="end">
+      <v-row class="align-end" no-gutters>
         <v-col cols="auto" class="pa-0">
           {{ $t("components_player_tabs_matchhistorytab.title") }}
         </v-col>
@@ -22,7 +22,7 @@
       </v-row>
     </v-card-title>
     <v-card-text class="pt-4 pb-3">
-      <v-row no-gutters align="end" class="player-match-controls-row">
+      <v-row no-gutters class="player-match-controls-row align-end">
         <v-col cols="auto" class="pa-0">
           <v-menu location="bottom start" transition="fade-transition">
             <template v-slot:activator="{ props }">
@@ -220,7 +220,7 @@
       </v-row>
     </v-card-text>
     <v-card-text v-if="foundPlayer">
-      <v-row align="center">
+      <v-row class="align-center">
         <v-col cols="12">
           <div>vs. {{ foundPlayer }}</div>
           <span class="w3-won">Wins: {{ opponentWins }}</span>

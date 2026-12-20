@@ -46,7 +46,7 @@ describe("PlayerSearch", () => {
 
   // Goes through the real input, so VAutocomplete drives the search text and focus.
   async function type(text: string) {
-    const input = wrapper.find("input");
+    const input = wrapper.find("input[type=text]");
     await input.trigger("focus");
     await input.setValue(text);
   }
@@ -162,7 +162,7 @@ describe("PlayerSearch", () => {
     await type("abc");
     await vi.advanceTimersByTimeAsync(500);
     await pick("abc#1");
-    await wrapper.find("input").trigger("blur");
+    await wrapper.find("input[type=text]").trigger("blur");
     await flushPromises();
 
     expect(autocomplete.props("modelValue")).toBe("abc#1");

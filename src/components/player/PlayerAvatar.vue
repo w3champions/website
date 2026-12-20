@@ -46,7 +46,7 @@
 
         <v-card-text>
           <!-- Starter Icons -->
-          <v-row class="pb-3" align="center" justify="center">
+          <v-row class="pb-3 align-center justify-center">
             <v-card-text class="py-0 w-100" align="center">Starter</v-card-text>
             <v-col v-for="number in starterPicNumbers" :key="number" cols="auto">
               <v-tooltip location="top" content-class="w3-tooltip elevation-1">
@@ -67,10 +67,8 @@
           <v-row
             v-for="race in races"
             :key="race"
-            class="mt-0 mb-2"
+            class="mt-0 mb-2 align-center justify-center"
             style="padding-left: 25px; padding-right: 25px"
-            align="center"
-            justify="center"
           >
             <v-card-text class="py-0 w-100" align="center">
               {{ enumToString(race) }}
@@ -91,7 +89,7 @@
           </v-row>
 
           <!-- Special Icons -->
-          <v-row v-if="specialPictures.length > 0" align="center" justify="center">
+          <v-row v-if="specialPictures.length > 0" class="align-center justify-center">
             <v-card-text class="py-0 w-100" align="center">Specials</v-card-text>
             <v-col v-for="specialPicture in specialPictures" :key="specialPicture.pictureId" cols="auto">
               <v-tooltip location="top" content-class="w3-tooltip elevation-1">
@@ -273,14 +271,14 @@
                       icon-color="primary"
                       glow
                     >
-                      <template v-slot:item="{ props, item }">
+                      <template v-slot:item="{ props, internalItem: item }">
                         <v-list-item v-bind="props" :title="item.raw.country">
                           <template v-slot:prepend>
                             <country-flag :country="item.raw.countryCode" size="normal" class="ma-0" />
                           </template>
                         </v-list-item>
                       </template>
-                      <template v-slot:selection="{ item }">
+                      <template v-slot:selection="{ internalItem: item }">
                         <country-flag :country="item.raw.countryCode" size="normal" style="margin: 0;" />
                         {{ item.raw.country }}
                       </template>

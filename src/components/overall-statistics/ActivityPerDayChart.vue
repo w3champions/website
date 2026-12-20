@@ -13,7 +13,7 @@ import LineChart, { defaultOptions, getBackgroundColor } from "@/components/over
 import type { ChartData, ChartDataset, ChartOptions, Point } from "chart.js";
 import { EGameMode } from "@/store/types";
 import { parseJSON } from "date-fns";
-import { utcToZonedTime } from "date-fns-tz";
+import { toZonedTime } from "date-fns-tz";
 
 export default defineComponent({
   name: "ActivityPerDayChart",
@@ -59,7 +59,7 @@ export default defineComponent({
     // Get the list of dates for the x-axis
     const gameDayDates = computed(() => allSet.value.gameDays
       .slice(0, allSet.value.gameDays.length - 1) // Drop today's data (last entry)
-      .map((g) => utcToZonedTime(parseJSON(g.date), "UTC"))
+      .map((g) => toZonedTime(parseJSON(g.date), "UTC"))
     );
 
     // Recompute the "All" set using all the other game modes,
@@ -107,7 +107,7 @@ export default defineComponent({
                 .map((g) => ({
                   // The date is midnight UTC, but parseJSON returns it in local time,
                   // so we need to convert it back to UTC
-                  x: utcToZonedTime(parseJSON(g.date), "UTC").getTime(),
+                  x: toZonedTime(parseJSON(g.date), "UTC").getTime(),
                   // If on, normalize the games played by the mode's multiplier
                   y: g.gamesPlayed * (props.normalized ? normalizingMultiplier(c.gameMode) : 1),
                 } satisfies Point)),

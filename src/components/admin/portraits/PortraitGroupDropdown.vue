@@ -16,7 +16,7 @@
                 {{ group }}
               </v-list-item>
             </template>
-            <v-row no-gutters justify="start">
+            <v-row class="justify-start" no-gutters>
               <v-col v-for="portraitId in hoveredGroupPortraits(group)" :key="portraitId" cols="1" md="1">
                 <assign-portrait
                   :portraitId="portraitId"

@@ -36,7 +36,7 @@
         autocomplete="off"
         variant="underlined"
       >
-        <template v-slot:item="{ props, item }">
+        <template v-slot:item="{ props, internalItem: item }">
           <v-list-item :prepend-avatar="getPlayerAvatarUrl(item.raw)" v-bind="props">
             <div>
               <v-list-item-title>
@@ -123,7 +123,7 @@ export default defineComponent({
     }
 
     // Reached the end of the list, try to load more players
-    function endIntersect(_entries: unknown, _observer: unknown, isIntersecting: boolean) {
+    function endIntersect(isIntersecting: boolean) {
       if (isIntersecting && !isLoading.value && allowAppend()) {
         searchChangeHandler(true);
       }

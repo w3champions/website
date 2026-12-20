@@ -3,7 +3,7 @@
     <v-card-title>
       Edit map files
     </v-card-title>
-    <v-row dense justify="center">
+    <v-row class="justify-center" density="compact">
       <div class="text-h6">{{ map.name }} ({{ map.id }})</div>
     </v-row>
     <v-card-text>

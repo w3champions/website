@@ -45,7 +45,7 @@ async function main() {
     // The CI build has no key and ships this file as committed. Add every new string to the sheet too: the next sync rewrites this file.
 
     const data = ${JSON.stringify(locales, null, 2)};export default data;`;
-  const fileContent = prettier.format(content, { parser: "babel" });
+  const fileContent = await prettier.format(content, { parser: "babel" });
 
   fs.writeFileSync("src/locales/data.ts", fileContent);
 }

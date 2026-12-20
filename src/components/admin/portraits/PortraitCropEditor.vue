@@ -100,7 +100,8 @@ const animatedStyle = computed(() => {
   return {
     width: `${source.value.naturalWidth / crop.side * 100}%`,
     height: `${source.value.naturalHeight / crop.side * 100}%`,
-    left: `${-crop.x / crop.side * 100}%`, top: `${-crop.y / crop.side * 100}%`,
+    left: `${-crop.x / crop.side * 100}%`,
+    top: `${-crop.y / crop.side * 100}%`,
   };
 });
 const drag = ref<{ id: number; x: number; y: number } | null>(null);

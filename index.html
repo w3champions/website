@@ -4,6 +4,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <!-- Declare the Vuetify 4 cascade layer order before any stylesheet loads. Vite splits Vuetify into its own CSS chunk, and without
+       this statement the browser orders the layers by first appearance (vuetify-components before vuetify-core), so the reset overrides
+       component paddings. See the Custom layer order section of the Vuetify upgrade guide. -->
+  <style>@layer vuetify-core, vuetify-components, vuetify-overrides, vuetify-utilities, vuetify-final;</style>
   <title>W3Champions</title>
   <link rel="icon" href="/favicon.ico?v=5">
   <script type="text/javascript" src="/env.js?v=5"></script>

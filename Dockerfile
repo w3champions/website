@@ -1,13 +1,13 @@
 # build stage
-FROM node:24-alpine as build-stage
+FROM node:26-alpine AS build-stage
 WORKDIR /app
 COPY package.json package-lock.json ./
-RUN npm install --frozen-lockfile
+RUN npm ci
 COPY . .
 RUN npm run build:prod
 
 # production stage
-FROM nginx:stable-alpine as production-stage
+FROM nginx:stable-alpine AS production-stage
 
 # Nginx config
 RUN rm -rf /etc/nginx/conf.d

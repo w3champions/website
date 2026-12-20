@@ -10,7 +10,7 @@
 
     <template v-else-if="stats.totalGames > 0">
       <!-- Score block: centered, player context already in match header above -->
-      <v-row justify="center">
+      <v-row class="justify-center">
         <v-col cols="auto" class="text-center">
           <div class="d-flex justify-center align-center ga-6">
             <span class="text-body-2 score-name text-primary text-right">{{ playerName }}</span>
@@ -29,7 +29,7 @@
       </v-row>
 
       <!-- Previous matches -->
-      <v-row v-if="timeline.length > 0" justify="center" class="mt-5 mb-2">
+      <v-row v-if="timeline.length > 0" class="mt-5 mb-2 justify-center">
         <v-col cols="10" lg="6" class="h2h-content">
           <div ref="scrollBox" class="match-list-scroll">
             <template v-for="entry in timeline" :key="entry.season">

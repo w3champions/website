@@ -12,7 +12,7 @@
         {{ $t("common.retry") || "Retry" }}
       </v-btn>
     </div>
-    <slot v-else :token="token" :getToken="getToken"></slot>
+    <slot v-else :token="token" :getToken="getToken" />
   </div>
 </template>
 

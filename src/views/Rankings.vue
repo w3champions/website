@@ -102,7 +102,7 @@
             variant="underlined"
             class="w3-autocomplete"
           >
-            <template v-slot:item="{ props, item }">
+            <template v-slot:item="{ props, internalItem: item }">
               <template v-if="item?.raw?.player === undefined">
                 {{ item.raw }}
               </template>

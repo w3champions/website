@@ -17,6 +17,6 @@
     "scripts/key.ts"
   ],
   "plugins": [
-    "https://plugins.dprint.dev/typescript-0.88.10.wasm"
+    "https://plugins.dprint.dev/typescript-0.104.2.wasm"
   ]
 }
